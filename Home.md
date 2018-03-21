@@ -9,3 +9,7 @@ https://www.guru99.com/restful-web-services.html
 
 Spring security with struts2<br/>
 https://deepeshdarshan.wordpress.com/2014/08/07/struts2-spring-security-custom-form-example/
+
+Spring4 security with xml and Spring MVC
+
+http://www.codejava.net/frameworks/spring/spring-web-mvc-security-basic-example-part-1-with-xml-configuration
