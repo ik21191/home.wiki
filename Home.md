@@ -13,3 +13,5 @@ https://deepeshdarshan.wordpress.com/2014/08/07/struts2-spring-security-custom-f
 Spring4 security with xml and Spring MVC
 
 http://www.codejava.net/frameworks/spring/spring-web-mvc-security-basic-example-part-1-with-xml-configuration
+
+JDBC connection pooling using tomcat7 : https://www.journaldev.com/2513/tomcat-datasource-jndi-example-java
