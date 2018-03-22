@@ -15,3 +15,9 @@ Spring4 security with xml and Spring MVC
 http://www.codejava.net/frameworks/spring/spring-web-mvc-security-basic-example-part-1-with-xml-configuration
 
 JDBC connection pooling using tomcat7 : https://www.journaldev.com/2513/tomcat-datasource-jndi-example-java
+
+https://developer.jboss.org/wiki/UsingHibernateWithTomcat
+
+http://www.jcombat.com/core-java/understanding-connection-pooling
+
+https://wiki.apache.org/tomcat/TomcatHibernate
