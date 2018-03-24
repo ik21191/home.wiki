@@ -27,3 +27,5 @@ http://www.jcombat.com/core-java/understanding-connection-pooling
 https://wiki.apache.org/tomcat/TomcatHibernate
 
 Factory design pattern : https://www.journaldev.com/1392/factory-design-pattern-in-java/amp
+
+Stateless and stateful webservices: https://nordicapis.com/defining-stateful-vs-stateless-web-services/
