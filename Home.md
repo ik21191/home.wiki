@@ -1,4 +1,6 @@
-_**N-Tier architecture**_ :  https://stackify.com/n-tier-architecture/
+_**N-Tier architecture**_ :  N-tier architecture is also called multi-tier architecture because the software is engineered to have the processing, data management, and presentation functions physically and logically separated.  That means that these different functions are hosted on several machines or clusters, ensuring that services are provided without resources being shared and, as such, these services are delivered at top capacity.  The “N” in the name n-tier architecture refers to any number from 1.
+
+_**Reference**_ : https://stackify.com/n-tier-architecture/
 
 Whey use Unit test case
 https://stackoverflow.com/questions/10858990/why-use-junit-for-testing
