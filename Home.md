@@ -4,6 +4,8 @@ _**Reference**_ : https://stackify.com/n-tier-architecture/
 
 Difference between n-Tier and MVC architecture application: https://www.quora.com/What-is-the-difference-between-MVC-and-N-Tiered-architecture
 
+Project architecture: https://stackoverflow.com/questions/286846/describe-the-architecture-you-use-for-java-web-applications
+
 Whey use Unit test case
 https://stackoverflow.com/questions/10858990/why-use-junit-for-testing
 
