@@ -6,6 +6,8 @@ Difference between n-Tier and MVC architecture application: https://www.quora.co
 
 Project architecture: https://stackoverflow.com/questions/286846/describe-the-architecture-you-use-for-java-web-applications
 
+More definition of web architecture: https://stackify.com/web-application-architecture/
+
 Whey use Unit test case
 https://stackoverflow.com/questions/10858990/why-use-junit-for-testing
 
