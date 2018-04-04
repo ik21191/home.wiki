@@ -44,3 +44,5 @@ http://www.baeldung.com/creational-design-patterns
 Stateless and stateful webservices: https://nordicapis.com/defining-stateful-vs-stateless-web-services/
 
 _**Redis**_: Download and run Redis server: https://github.com/ServiceStack/redis-windows
+
+You can run the redis server from gitbash with configuration file like ./redis-server.exe redis.windows.conf
