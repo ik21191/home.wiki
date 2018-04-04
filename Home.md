@@ -42,3 +42,5 @@ https://www.journaldev.com/1392/factory-design-pattern-in-java/amp
 http://www.baeldung.com/creational-design-patterns
 
 Stateless and stateful webservices: https://nordicapis.com/defining-stateful-vs-stateless-web-services/
+
+_**Redis**_: Download and run Redis server: https://github.com/ServiceStack/redis-windows
