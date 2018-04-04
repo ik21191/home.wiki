@@ -16,7 +16,15 @@ Thread: https://beginnersbook.com/2015/01/what-is-the-difference-between-a-proce
 Inserting billions of records in map
 http://kotek.net/blog/3G_map
 
-Micro Services: https://jaxenter.com/introduction-microservices-java-136067.html
+_**Micro Services**_: Microservices, or microservice architecture, is an approach to application development in which a large application is built as a suite of modular components or services.
+
+Each module supports a specific task or business goal and uses a simple, well-defined interface, such as an application programming interface (API), to communicate with other sets of services.
+
+Each module communicate with lightweight mechanisms, often an HTTP resource API.
+
+In microservice architecture, an application is divided into services. Each service runs a unique process and usually manages its own database. A service can generate alerts, log data, support user interfaces (UIs), handle user identification or authentication, and perform various other tasks.
+
+https://jaxenter.com/introduction-microservices-java-136067.html
 
 Restful Webservices:<br/>
 https://www.guru99.com/restful-web-services.html
