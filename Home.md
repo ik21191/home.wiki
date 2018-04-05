@@ -54,3 +54,5 @@ Stateless and stateful webservices: https://nordicapis.com/defining-stateful-vs-
 _**Redis**_: Download and run Redis server: https://github.com/ServiceStack/redis-windows
 
 You can run the redis server from gitbash with configuration file like ./redis-server.exe redis.windows.conf
+
+_**Memory Leak in Java**_: In Java, when a developer wants to create and use a new object using, e.g. new Integer(5), he doesn't have to allocate memory – this is being taken care of by the Java Virtual Machine (JVM). During the life of the application JVM periodically checks which objects in memory are still being used and which are not. Unused objects can be discarded and memory reclaimed and reused again. This process is called garbage collection and the corresponding piece of JVM is called Garbage Collector, or GC.
