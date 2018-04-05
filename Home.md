@@ -59,4 +59,5 @@ _**Memory Leak in Java**_: In Java, when a developer wants to create and use a n
 
 _**Memory leak in Java is a situation where some objects are not used by application any more, but GC fails to recognize them as unused.**_
 
-_**Reference**_: https://dzone.com/articles/what-memory-leak-java
+_**Reference**_: https://dzone.com/articles/what-memory-leak-java<br/>
+Explain with Diagram and program: https://stackify.com/memory-leaks-java/
