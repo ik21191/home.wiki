@@ -61,3 +61,5 @@ _**Memory leak in Java is a situation where some objects are not used by applica
 
 _**Reference**_: https://dzone.com/articles/what-memory-leak-java<br/>
 Explain with Diagram and program: https://stackify.com/memory-leaks-java/
+
+Volatile keyword: http://tutorials.jenkov.com/java-concurrency/volatile.html
