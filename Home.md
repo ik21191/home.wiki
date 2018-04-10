@@ -62,4 +62,6 @@ _**Memory leak in Java is a situation where some objects are not used by applica
 _**Reference**_: https://dzone.com/articles/what-memory-leak-java<br/>
 Explain with Diagram and program: https://stackify.com/memory-leaks-java/
 
-Volatile keyword: http://tutorials.jenkov.com/java-concurrency/volatile.html
+Volatile keyword: The volatile keyword in Java is used as an indicator to Java compiler and Thread that do not cache value of this variable and always read it from main memory.
+ 
+http://tutorials.jenkov.com/java-concurrency/volatile.html
