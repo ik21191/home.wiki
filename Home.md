@@ -65,5 +65,3 @@ Explain with Diagram and program: https://stackify.com/memory-leaks-java/
 Volatile keyword: The volatile keyword in Java is used as an indicator to Java compiler and Thread that do not cache value of this variable and always read it from main memory.
  
 http://tutorials.jenkov.com/java-concurrency/volatile.html
-
-_**How to avoid deadlock:**_ One of the best ways to prevent the potential for deadlock is to avoid acquiring more than one lock at a time, which is often practical. However, if that is not possible, you need a strategy that ensures you acquire multiple locks in a consistent, defined order.
