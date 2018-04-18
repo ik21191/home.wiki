@@ -8,3 +8,5 @@ A Java developer is responsible for many duties throughout the development lifec
 * Recommend changes to improve established java application processes
 * Develop technical designs for application development
 * Develop application code for java programs
+
+https://www.quora.com/What-is-the-best-way-to-answer-tell-me-about-yourself-for-a-Java-developer-with-3-years-of-experience
