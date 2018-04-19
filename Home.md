@@ -65,6 +65,8 @@ As a result, these objects remain in memory indefinitely reducing the amount of 
 _**Reference**_: https://dzone.com/articles/what-memory-leak-java<br/>
 Explain with Diagram and program: https://stackify.com/memory-leaks-java/
 
+_**Garbage Collection Questions**_: http://www.baeldung.com/java-memory-management-interview-questions
+
 Volatile keyword: The volatile keyword in Java is used as an indicator to Java compiler and Thread that do not cache value of this variable and always read it from main memory.
  
 http://tutorials.jenkov.com/java-concurrency/volatile.html
