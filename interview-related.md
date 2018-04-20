@@ -36,3 +36,5 @@ Design, develop and implement new integration.
 Execute system development and maintenance activities.
 
 Develop solutions to improvise performance and scalability of systems.
+
+http://www.geniusone.com/articles/JobDescriptionSeniorSoftwareEngineer
