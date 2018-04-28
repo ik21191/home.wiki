@@ -70,3 +70,5 @@ _**Garbage Collection Questions**_: http://www.baeldung.com/java-memory-manageme
 Volatile keyword: The volatile keyword in Java is used as an indicator to Java compiler and Thread that do not cache value of this variable and always read it from main memory.
  
 http://tutorials.jenkov.com/java-concurrency/volatile.html
+
+Finalize() method: https://www.geeksforgeeks.org/g-fact-24-finalfinally-and-finalize-in-java/
