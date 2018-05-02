@@ -39,6 +39,4 @@ Develop solutions to improvise performance and scalability of systems.
 
 http://www.geniusone.com/articles/JobDescriptionSeniorSoftwareEngineer
 
-_**Why do you want to change your company**_ : I want to change my company for better opportunity, more challenges, and career growth.
-
-Growth is limited in my current employer’s organisation because it is relatively small, so I need to look elsewhere, outside of the current organisation, and this opportunity looks very interesting to me
+_**Why do you want to change your company**_ : I really like my current employer. I have learned a lot there and they have been good to me but the growth is limited in my current employer’s organisation because it is relatively small, so I am looking for a company where I can get better opportunity, more challenges and career growth.
