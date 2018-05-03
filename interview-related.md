@@ -40,3 +40,5 @@ Develop solutions to improvise performance and scalability of systems.
 http://www.geniusone.com/articles/JobDescriptionSeniorSoftwareEngineer
 
 _**Why do you want to change your company**_ : I really like my current employer. I have learned a lot there and they have been good to me but the growth is limited in my current employer’s organisation because it is relatively small, so I am looking for a company where I can get better opportunity, more challenges and career growth.
+
+_**Manager Round**_ : https://www.glassdoor.co.in/Interview/software-engineering-manager-interview-questions-SRCH_KO0,28.htm
