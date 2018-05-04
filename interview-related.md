@@ -2,12 +2,15 @@ A Java developer is responsible for many duties throughout the development lifec
 
 * Design, implement and maintain java application phases
 * To take part in software and architectural development activities
-* Conduct software analysis, programming, testing and debugging
 * Identifying production and non-production application issues
-* Develop, test, implement and maintain application software
+* Review and Repair legacy codes
+* Write, Edit and Debug new programs of assigned task
 * Recommend changes to improve established java application processes
 * Develop technical designs for application development
 * Develop application code for java programs
+* Document code consistently throughout the development process by listing description of program with special instructions.
+* working with upper level management
+* Responding promptly and professionally to bug report
 
 https://www.quora.com/What-is-the-best-way-to-answer-tell-me-about-yourself-for-a-Java-developer-with-3-years-of-experience
 
