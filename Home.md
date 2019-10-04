@@ -72,3 +72,7 @@ Volatile keyword: The volatile keyword in Java is used as an indicator to Java c
 http://tutorials.jenkov.com/java-concurrency/volatile.html
 
 Finalize() method: https://www.geeksforgeeks.org/g-fact-24-finalfinally-and-finalize-in-java/
+
+Spring Data Repository:
+
+https://thoughts-on-java.org/what-is-spring-data-jpa-and-why-should-you-use-it/#relationship
