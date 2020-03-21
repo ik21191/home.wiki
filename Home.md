@@ -16,6 +16,10 @@ Thread: https://beginnersbook.com/2015/01/what-is-the-difference-between-a-proce
 Inserting billions of records in map
 http://kotek.net/blog/3G_map
 
+Microservices architecture vs monolithic architecture
+First, let’s compare microservices vs monolithic architecture.  A monolithic application is built as a single unit. Enterprise Applications are built in three parts: a database (consisting of many tables usually in a relational database management system), a client-side user interface (consisting of HTML pages and/or JavaScript running in a browser), and a server-side application. This server-side application will handle HTTP requests, execute some domain-specific logic, retrieve and update data from the database, and populate the HTML views to be sent to the browser. It is a monolith – a single logical executable. To make any alterations to the system, a developer must build and deploy an updated version of the server-side application.
+Resource: https://www.mulesoft.com/resources/api/microservices-vs-monolithic
+
 _**Micro Services**_: Microservices, or microservice architecture, is an approach to application development in which a large application is built as a suite of modular components or services.
 
 Each module supports a specific task or business goal and uses a simple, well-defined interface, such as an application programming interface (API), to communicate with other sets of services.
