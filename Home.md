@@ -30,6 +30,15 @@ In microservice architecture, an application is divided into services. Each serv
 
 https://jaxenter.com/introduction-microservices-java-136067.html
 
+
+
+
+
+
+
+
+https://medium.com/koderlabs/introduction-to-monolithic-architecture-and-microservices-architecture-b211a5955c63
+
 Restful Webservices:<br/>
 https://www.guru99.com/restful-web-services.html
 
