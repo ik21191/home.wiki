@@ -14,12 +14,8 @@ A Java developer is responsible for many duties throughout the development lifec
 
 https://www.quora.com/What-is-the-best-way-to-answer-tell-me-about-yourself-for-a-Java-developer-with-3-years-of-experience
 
-Main Menu
-Great Sample Resume - Free resume builder
-Create Resume
-Senior Software Engineer Responsibilities and Duties
-Posted in Job Responsibilities
-FacebookTwitterLinkedInGoogle+
+**Senior Software Engineer Responsibilities and Duties**
+
 Design, develop and implement applications that support day-to-day operations.
 
 Provide innovative solutions to complex business problems.
