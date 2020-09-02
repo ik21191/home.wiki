@@ -148,3 +148,5 @@ Yes. Local inner class can be abstract.
 13) Can abstract method declaration include throws clause?
 
 Yes. Abstract methods can be declared with throws clause.
+
+_**It’s best of both worlds, you can get the advantage of interface for declaring type, and flexibility of abstract class to implement common behavior in one place. Effective Java has a nice chapter on how to use interface and abstract class in Java, which is worth reading.**_
