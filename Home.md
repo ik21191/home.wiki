@@ -60,8 +60,15 @@ https://wiki.apache.org/tomcat/TomcatHibernate
 Factory design pattern : 
 https://www.journaldev.com/1827/java-design-patterns-example-tutorial
 https://www.journaldev.com/1392/factory-design-pattern-in-java/amp
+
 _**Facade Design Pattern**_: http://www.thejavageek.com/2016/06/21/facade-design-pattern/
 http://www.baeldung.com/creational-design-patterns
+
+**Builder Design Patter**
+
+https://howtodoinjava.com/design-patterns/creational/builder-pattern-in-java/#:~:text=The%20builder%20pattern%20is%20a,object%20it%20is%20to%20create.
+
+https://dzone.com/articles/design-patterns-the-builder-pattern
 
 Stateless and stateful webservices: https://nordicapis.com/defining-stateful-vs-stateless-web-services/
 
