@@ -57,6 +57,10 @@ http://www.jcombat.com/core-java/understanding-connection-pooling
 
 https://wiki.apache.org/tomcat/TomcatHibernate
 
+**Singleton Design Patter**
+
+https://www.geeksforgeeks.org/singleton-design-pattern/
+
 Factory design pattern : 
 https://www.journaldev.com/1827/java-design-patterns-example-tutorial
 https://www.journaldev.com/1392/factory-design-pattern-in-java/amp
