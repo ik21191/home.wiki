@@ -57,7 +57,7 @@ http://www.jcombat.com/core-java/understanding-connection-pooling
 
 https://wiki.apache.org/tomcat/TomcatHibernate
 
-**Singleton Design Patter**
+**Singleton Design Pattern**
 
 https://www.geeksforgeeks.org/singleton-design-pattern/
 
