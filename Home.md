@@ -78,6 +78,10 @@ https://howtodoinjava.com/design-patterns/creational/builder-pattern-in-java/#:~
 
 https://dzone.com/articles/design-patterns-the-builder-pattern
 
+**Decorator patter**
+
+https://dzone.com/articles/decorator-design-pattern-in-java
+
 Stateless and stateful webservices: https://nordicapis.com/defining-stateful-vs-stateless-web-services/
 
 _**Redis**_: Download and run Redis server: https://github.com/ServiceStack/redis-windows
