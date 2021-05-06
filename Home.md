@@ -174,7 +174,3 @@ _**It’s best of both worlds, you can get the advantage of interface for declar
 **Reference** : https://dzone.com/articles/how-to-create-an-immutable-class-in-java
 
 https://www.journaldev.com/129/how-to-create-immutable-class-in-java
-
-**Kafka**
-
-https://howtodoinjava.com/kafka/getting-started-windows-10/
