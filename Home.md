@@ -99,6 +99,10 @@ Explain with Diagram and program: https://stackify.com/memory-leaks-java/
 
 _**Garbage Collection Questions**_: http://www.baeldung.com/java-memory-management-interview-questions
 
+_**Cloning**_ : 
+
+**Copy constructor** : https://www.baeldung.com/java-copy-constructor#:~:text=A%20copy%20constructor%20in%20a,copy%20of%20an%20existing%20object.
+
 Volatile keyword: The volatile keyword in Java is used as an indicator to Java compiler and Thread that do not cache value of this variable and always read it from main memory.
  
 http://tutorials.jenkov.com/java-concurrency/volatile.html
