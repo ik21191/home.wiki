@@ -135,3 +135,5 @@ Yes. Local inner class can be abstract.
 Yes. Abstract methods can be declared with throws clause.
 
 _**It’s best of both worlds, you can get the advantage of interface for declaring type, and flexibility of abstract class to implement common behavior in one place.**_
+
+https://www.tutorialspoint.com/when-to-use-an-abstract-class-and-when-to-use-an-interface-in-java
