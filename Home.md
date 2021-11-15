@@ -137,3 +137,7 @@ Yes. Abstract methods can be declared with throws clause.
 _**It’s best of both worlds, you can get the advantage of interface for declaring type, and flexibility of abstract class to implement common behavior in one place.**_
 
 https://www.tutorialspoint.com/when-to-use-an-abstract-class-and-when-to-use-an-interface-in-java
+
+## LRU Cache:
+https://www.educative.io/m/implement-least-recently-used-cache <br/>
+https://www.interviewcake.com/concept/java/lru-cache
