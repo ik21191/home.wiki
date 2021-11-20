@@ -30,3 +30,6 @@ public class FlyingBirds extends Bird{
 public class Duck extends FlyingBirds{}
 public class Ostrich extends Bird{} 
 ```
+
+## OOA and OOD
+https://cybarlab.com/ooa
