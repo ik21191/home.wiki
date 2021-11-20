@@ -33,4 +33,5 @@ public class Ostrich extends Bird{}
 
 ## OOA and OOD
 Object Oriented Analysis (OOA) is the first technical activity performed as part of object oriented software engineering.<br/>
+https://science.jrank.org/programming/ObjectOriented_Design_OOD.html<br/>
 https://cybarlab.com/ooa
