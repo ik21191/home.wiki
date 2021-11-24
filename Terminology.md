@@ -1,6 +1,7 @@
 **SOLID Principle** : https://www.baeldung.com/solid-principles<br/>
 **Brief definition:** https://javatechonline.com/solid-principles-the-liskov-substitution-principle/<br/>
-**Liskov Substitution :** https://www.baeldung.com/java-liskov-substitution-principle
+**Liskov Substitution :** https://www.baeldung.com/java-liskov-substitution-principle<br/>
+**Difference b/w Design Principles and Design Pattern:** https://www.tutorialsteacher.com/articles/difference-between-design-principle-and-design-pattern
 
 **SRP**: The single responsibility principle is a computer programming principle that states that every module or class should have responsibility over a single part of the functionality provided by the software, and that responsibility should be entirely encapsulated by the class. All its services should be narrowly aligned with that responsibility.
 E.g
