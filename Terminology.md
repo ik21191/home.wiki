@@ -38,3 +38,6 @@ public class Ostrich extends Bird{}
 Object Oriented Analysis (OOA) is the first technical activity performed as part of object oriented software engineering.<br/>
 https://science.jrank.org/programming/ObjectOriented_Design_OOD.html<br/>
 https://cybarlab.com/ooa
+
+## Cohesion and Coupling:
+https://dare2compete.com/blog/difference-between-cohesion-and-coupling-in-software-engineering
